@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Daniel · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Daniel Preston by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Daniel">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @prestonhardscapedesign by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Daniel · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Preston Operator Mentorship</h1>
+  </header>
+
+  
+<p><strong>Architecture:</strong> Two-tier ladder on the Preston-personal brand sitting above the existing Hardscape Mentor JV. Built to ship in less than 7 days from kickoff.</p>
+<hr />
+<h2>Funnel Map (top to bottom)</h2>
+<pre><code>TOP OF FUNNEL
+  - @prestonhardscapedesign (61K IG)
+  - Preston Hardscape Design YouTube + &quot;Hometown Hardscapes&quot; series
+  - BRUNT podcast appearances + TrueWerk ambassadorship
+  - Hardscape Mentor cross-pollination (107K IG, podcast, blog) - referenced, not competed with
+       |
+       v
+LEAD CAPTURE
+  - &quot;Hardscape Operator Profitability Audit&quot; 14-question scorecard
+  - Hosted on Typeform, embedded on prestonhardscapedesign.com
+  - Score-band-segmented email list (Beehiiv or ConvertKit)
+       |
+       v
+NURTURE
+  - 4-touch scorecard-result email sequence segmented by score band
+  - High-scorer band routes to cohort application
+  - Mid-scorer band routes to Hardscape Mentor Elite ($47/mo + Mastermind)
+  - Low-scorer band routes to free YouTube playlists + Hardscape Mentor Standard ($47/mo library)
+       |
+       v
+HIGH-TICKET TIER (NEW)
+  - Preston Operator Mentorship - 12 weeks, 8-12 operators per cohort
+  - Two cohorts a year
+  - $7,500-$15,000 (hint pricing on landing, exact tier locked on application call)
+  - Includes Hardscape Mentor Elite membership as a perk
+       |
+       v
+RECURRING TIER (POST-INSTALL)
+  - &quot;Preston Build Notes&quot; - $19/mo on Beehiiv or Substack
+  - Build breakdown digest, build-pricing templates, quarterly Q&amp;A
+  - Cohort grads default into a 90-day Build Notes trial on graduation
+  - Hardscape Mentor Elite members get it included
+</code></pre>
+<p>The Hardscape Mentor JV continues to run in parallel and is reinforced (Elite mentioned as a step, not skipped). Preston-direct revenue lives at the cohort + Build Notes layer.</p>
+<h2>Tech Stack</h2>
+<ul>
+<li><strong>Landing page hosting:</strong> GitHub Pages (<code>andrei170.github.io/daniel-preston-landing/</code>) for the AG1-built sample. Production version routes to <code>prestonhardscapedesign.com/cohort</code> post-handoff.</li>
+<li><strong>Application form:</strong> Typeform (<code>uTtFirS4</code> for the AG1 demo, replaced with Daniel's own Typeform on go-live).</li>
+<li><strong>Email capture + nurture:</strong> Beehiiv (preferred for newsletter-style + paid Build Notes layer downstream) or ConvertKit if Daniel already has one.</li>
+<li><strong>Scorecard:</strong> Typeform 14-question, branching logic, score-band routing.</li>
+<li><strong>Payment:</strong> Stripe for the cohort, Stripe + Beehiiv-paid for Build Notes.</li>
+<li><strong>Community:</strong> Hardscape Mentor "THE HERD" private FB group reused for the cohort cohort-only channel. No new platform overhead.</li>
+<li><strong>Cohort delivery:</strong> Zoom (two live calls a week, recorded), shared Google Drive folder per operator for bid + design reviews.</li>
+<li><strong>Analytics:</strong> GA4 + Plausible (privacy-first dual install) on prestonhardscapedesign.com.</li>
+<li><strong>CRM:</strong> GHL or HubSpot Free, scorecard + application + Stripe events all wired.</li>
+</ul>
+<h2>Page Architecture (prestonhardscapedesign.com After Install)</h2>
+<ul>
+<li><strong>Homepage:</strong> Top-bar CTA pointed at the Profitability Audit scorecard. Existing portfolio stays intact.</li>
+<li><strong>/cohort:</strong> Preston Operator Mentorship landing (the AG1 build).</li>
+<li><strong>/audit:</strong> Scorecard landing (Typeform embed + framing).</li>
+<li><strong>/notes:</strong> Build Notes signup (post-install layer).</li>
+<li><strong>/contact-1:</strong> Existing service contact form for end-clients (homeowners). Untouched.</li>
+</ul>
+<h2>Days 1-7 Install Schedule</h2>
+<p><strong>Day 1:</strong>
+- Brand audit. Hex codes pulled from prestonhardscapedesign.com.
+- Scorecard questions finalised with Daniel (15-min review call).
+- Top-bar CTA on prestonhardscapedesign.com pointed at scorecard.</p>
+<p><strong>Day 2:</strong>
+- Scorecard built on Typeform. Scoring logic locked.
+- Email capture wired to Beehiiv.
+- 4-touch result-nurture sequence drafted.</p>
+<p><strong>Day 3:</strong>
+- Score-band routing tested end-to-end.
+- Nurture sequence approved by Daniel.
+- /audit page live.</p>
+<p><strong>Day 4:</strong>
+- Preston Operator Mentorship landing page deployed at /cohort.
+- VSL placeholder embedded (Hometown Hardscapes Episode 14).
+- Cohort application Typeform live.</p>
+<p><strong>Day 5:</strong>
+- Stripe wired to the cohort application flow.
+- Pre-cohort welcome flow drafted.
+- GA4 + Plausible installed and firing.</p>
+<p><strong>Day 6:</strong>
+- Pre-cohort welcome flow live.
+- End-to-end test: scorecard -&gt; nurture -&gt; application -&gt; Stripe -&gt; welcome flow.
+- Daniel walkthrough call (45 min).</p>
+<p><strong>Day 7:</strong>
+- Custom 90-second Daniel VSL filmed and embedded (replaces placeholder).
+- Final QA pass.
+- Go-live.</p>
+<p><strong>Money in the bank within 7 days of go-live.</strong> First applications expected inside the first 48 hours of scorecard traffic at Daniel's existing audience volume.</p>
+<h2>Phase 3 + Phase 4 (Post-Install, Daniel's Timeline)</h2>
+<ul>
+<li><strong>Phase 3 - Build Notes recurring layer:</strong> $19/mo paid newsletter. Beehiiv or Substack. Members-only build breakdowns, quarterly Q&amp;A, build-pricing templates as the utility hook. Launches 30-60 days after go-live once the cohort #1 is filling.</li>
+<li><strong>Phase 4 - Paid traffic:</strong> Top-performing organic Hometown Hardscapes clips repurposed as Meta + YouTube ads to the scorecard. Retargeting on landing-page abandons. Cold campaigns to lookalikes of cohort applicants. Launches 60-90 days after go-live.</li>
+</ul>
+<h2>Integration Points With Hardscape Mentor JV</h2>
+<ul>
+<li>The cohort sales page mentions Hardscape Mentor Elite as the "between-cohort home base." Reinforces the JV.</li>
+<li>Hardscape Mentor Elite members get a 10% cohort discount and priority application review. Reinforces the JV.</li>
+<li>Build Notes is included in Elite membership. Reinforces the JV.</li>
+<li>Cohort sequence does not duplicate Hardscape Mentor library content. The library teaches the foundation; the cohort applies it to each operator's specific business.</li>
+</ul>
+<p>The architecture is additive. The JV stays at $47/mo as the entry tier and library; the cohort is the high-touch graduate tier; Build Notes is the recurring middle layer. None of it cannibalises Luke.</p>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-03 &middot; Built for @prestonhardscapedesign</div>
+  </footer>
+</article>
+
+</body>
+</html>
